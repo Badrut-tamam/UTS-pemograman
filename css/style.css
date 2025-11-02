@@ -1,0 +1,14 @@
+body {
+  font-family: 'poppins', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 2px solid #eee;
+}
+
+footer {
+    font-size: 0.9rem;
+}
